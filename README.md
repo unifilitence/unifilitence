@@ -12,7 +12,7 @@
 ### 🛠️ 工坊 · Lab
 
 - **[dsh-notify-say](https://github.com/unifilitence/dsh-notify-say)** — 会开口说话的 DSH 桌面语音通知插件（Windows TTS / VOICEVOX）
-- **[dsh-perf-guard](https://github.com/unifilitence/dsh-perf-guard)** — 零轮询性能护航与可逆会话冷归档插件（持续施工中）
+- **[dsh-light-guard](https://github.com/unifilitence/dsh-light-guard)** — 零轮询性能护航与可逆会话冷归档插件（持续施工中）
 - **[卫戍协议 · 新六维评价](https://stronghold-sixdim.pages.dev)** — 明日方舟卫戍协议横向对比雷达图网页（纯本地截图识别 + 好友叠图 PK）
 
 ---
